@@ -1,0 +1,53 @@
+# Budget Tracker App
+
+## Overview
+Budget Tracker is a desktop application built with Python and Tkinter to help you manage your budget and expenses.
+
+## Requirements
+
+- Python 3.10 or newer
+- [pip](https://pip.pypa.io/en/stable/installation/)
+- The following Python packages:
+  - `tkinter` (usually included with Python)
+  - `bcrypt`
+  - `Pillow`
+  - `matplotlib`
+
+## Installation
+
+1. **Clone or download the project folder.**
+
+2. **Install dependencies:**
+   Open a terminal in the project folder and run:
+   ```powershell
+   pip install bcrypt Pillow matplotlib
+   ```
+
+## Running the App
+
+1. Open a terminal in the project folder:
+   ```powershell
+   cd "C:\Users\salaj\OneDrive\Desktop\budget_app"
+   ```
+
+2. Run the application:
+   ```powershell
+   python budget_app.py
+   ```
+
+## Usage
+
+- On first launch, register a new user.
+- Log in with your credentials.
+- Set your budget and add expenses.
+- View summaries and charts of your spending.
+
+## Notes
+
+- Data is stored locally in `users.json` and `data.json`.
+- For best appearance, place a `background.png` image in the project folder (optional).
+
+## Troubleshooting
+
+- If you get missing module errors, ensure you installed all dependencies.
+- If you see a syntax error, check that there are no stray characters at the top of

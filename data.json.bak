@@ -1,0 +1,27 @@
+{
+  "sarin": {
+    "budget": 2100.0,
+    "expenses": [
+      {
+        "amount": 200.0,
+        "category": "Transport",
+        "note": "pathao"
+      },
+      {
+        "amount": 500.0,
+        "category": "Bills",
+        "note": "test"
+      }
+    ]
+  },
+  "chirag": {
+    "budget": 10000.0,
+    "expenses": [
+      {
+        "amount": 100.0,
+        "category": "Other",
+        "note": "beer"
+      }
+    ]
+  }
+}
